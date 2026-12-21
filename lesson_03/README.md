@@ -7,4 +7,4 @@
 
 | Файл | Значение |
 |-|-|
-| | Домашнее задание от преподавателя |
+| [htmlCode](https://github.com/ktaesl/num_methods/blob/main/teacher_materials/lesson_03/htmlCode.pdf) | Домашнее задание от преподавателя |
