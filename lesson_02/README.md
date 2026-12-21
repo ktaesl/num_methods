@@ -2,7 +2,7 @@
 Тема занятия: Абсолютная и относительная погрешность.
 
 ## Домашнее задание
-Файл с заданием в папке (teacher_materials)[https://github.com/ktaesl/num_methods/tree/main/teacher_materials]
+Файл с заданием в папке [teacher_materials](https://github.com/ktaesl/num_methods/tree/main/teacher_materials)
 
 | Файл | Значение |
 |-|-|
