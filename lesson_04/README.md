@@ -7,4 +7,5 @@
 
 | Файл | Значение |
 |-|-|
-| | Домашнее задание от преподавателя |
+|[Chiselmethod_dz1](https://github.com/ktaesl/num_methods/blob/main/teacher_materials/lesson_04/Chiselmethod_dz1.pdf) | Домашнее задание от преподавателя |
+| [hw.py](https://github.com/ktaesl/num_methods/blob/main/lesson_04/hw.py) | Рещение домашнего задания |
