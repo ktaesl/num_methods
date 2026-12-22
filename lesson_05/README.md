@@ -7,5 +7,5 @@ NumPy: массивы, формы, типы данных и базовые оп�
 
 | Файл | Значение |
 |-|-|
-|[]() | Домашнее задание от преподавателя |
-| []() | Реiение домашнего задания |
+|[Chisel 3 dz](https://github.com/ktaesl/num_methods/blob/main/teacher_materials/lesson_05/Chisel%203%20dz.html) | Домашнее задание от преподавателя |
+| [hw](https://github.com/ktaesl/num_methods/blob/main/lesson_05/hw.py) | Реiение домашнего задания |
